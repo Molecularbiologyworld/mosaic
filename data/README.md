@@ -266,7 +266,7 @@ so PCA, bar graphs, and DE all see the same filtered set.
   colored by DIV.
 - DE on the integration page: `log2FC = mean(KD batches) / mean(SCRM batches)`,
   p-value from Welch's t-test on log2-transformed batch values. Bars are
-  classified by the same user p/`|`log2FC`|` cutoffs as the proteomics views.
+  classified by the same user p and |log2FC| cutoffs as the proteomics views.
 
 ---
 
