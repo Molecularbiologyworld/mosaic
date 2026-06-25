@@ -1,0 +1,8 @@
+# Theme: force a white-background light theme for every user.
+# This overrides the user's OS dark-mode preference inside the MOSAIC app.
+
+[theme]
+base = "light"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6FA"
+textColor = "#262730"

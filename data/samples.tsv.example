@@ -1,0 +1,5 @@
+sample_id	experiment	subject_id	condition	batch	assay_proteomics_wc	assay_proteomics_pm	assay_rnaseq	assay_glycan	notes
+S001	st3gal5_kd_i3a_emma_weir	P001	control	B1	1	1	1	0
+S002	st3gal5_kd_i3a_emma_weir	P002	st3gal5_kd	B1	1	1	1	1
+S003	st3gal5_kd_i3n_george_han	P003	control	B1	1	0	1	1
+S004	st3gal5_kd_i3n_george_han	P004	st3gal5_kd	B2	1	1	1	1

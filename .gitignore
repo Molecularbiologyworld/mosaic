@@ -1,0 +1,54 @@
+# =============================================================================
+# Lab data — NEVER commit any of this to a public repo
+# =============================================================================
+data/raw/**
+data/interim/**
+data/processed/**
+data/samples.tsv
+
+# Keep folder structure visible via .gitkeep files in committed-otherwise-empty
+# data subfolders, and the example sample sheet, but nothing else.
+!data/**/.gitkeep
+!data/samples.tsv.example
+!data/README.md
+
+# =============================================================================
+# Python build artefacts and virtual environments
+# =============================================================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.uv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# =============================================================================
+# Environment files and secrets
+# =============================================================================
+.env
+.env.local
+.streamlit/secrets.toml
+
+# =============================================================================
+# Jupyter
+# =============================================================================
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# =============================================================================
+# Editor / OS
+# =============================================================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =============================================================================
+# Scratch / throwaway scripts
+# =============================================================================
+scripts/_smoke_*.py
+scripts/_peek_*.py
